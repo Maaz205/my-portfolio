@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="header">
+          
+<div class="container">
+    <nav>
+    <img src="img/maazlogo.png" class="logo">
+
+    <ul id="sidemenu">
+        <li><a href="#header" onclick="closeMenu()">Home</a></li>
+        <li><a href="#about" onclick="closeMenu()">About</a></li>
+        <li><a href="#service" onclick="closeMenu()">Service</a></li>
+        <li><a href="#portfolio" onclick="closeMenu()">Portfolio</a></li>
+        <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+
+        <i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+    </ul>
+
+   <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+</nav>
+  
+    <div class="header-text">
+        <p>Front-end developer</p>
+        <h1>Hi,I'm <span>Muhammad </span><br>Maaz From Pakistan</h1>
+    </div>
+</div>
+    </div>
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="img/backgroung.jpeg">
+                </div>
+                  <div class="about-col-2">
+                    <h1 class="sub-title">About me</h1>
+                    <p>
+                        I am a passionate Front-End Developer who loves creating clean, responsive, and user-friendly websites. I enjoy turning creative ideas into interactive digital experiences using modern web technologies.
+
+I have a strong foundation in HTML, CSS, JavaScript and react (in progress) and I continuously work on improving my skills by building real-world projects. I focus on writing clean code and designing interfaces that provide a smooth and engaging user experience.
+
+I am always eager to learn new tools and frameworks to stay updated with the latest trends in web development. My goal is to build websites that are not only visually appealing but also fast, accessible, and performance-optimized.
+                    </p>
+                    <div class="tab-title">
+    <p class="tab-links active-link" onclick="opentab('skills', event)">Skills</p>
+    <p class="tab-links" onclick="opentab('experience', event)">Experience</p>
+    <p class="tab-links" onclick="opentab('education', event)">Education</p>
+</div>
+
+<div class="tab-contents active-tab" id="skills">
+    <ul>
+        <li><span>HTML</span><br>HTML</li><br>
+        <li><span>CSS</span><br>CSS</li><br>
+        <li><span>JavaScript</span><br>JavaScript</li><br>
+        <li><span>React</span><br>React</li>
+    </ul>
+</div>
+
+<div class="tab-contents" id="experience">
+    <ul>
+        <li><span>Fresher</span><br><br>Fresher</li>
+    </ul>
+</div>
+
+<div class="tab-contents" id="education">
+    <ul>
+        <li><span>2026 (Currently)</span><br>Web Development Training at SMIT</li><br>
+        <li><span>2026 (Currently)</span><br>Second Year</li><br>
+        <li><span>2024</span><br>Completed Matric</li>
+    </ul>
+</div>
+                    
+                    
+                  </div>
+            </div>
+        </div>
+ </div>
+ <div class="service" id="service">
+    <div class="container">
+        <h1 class="sub-title">My Service</h1>
+        <div class="service-list">
+            <div>
+                💻 
+                <h2>Front-End Development</h2>
+                <p>I build responsive and interactive websites using HTML, CSS, JavaScript, and React. I ensure that every website works smoothly across all devices and browsers.</p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                🚀
+                <h2> Performance Optimization</h2>
+                <p>I optimize websites for speed and performance to ensure fast loading times and better user engagement.</p>
+                <a href="#">Learn more</a>
+            </div>
+         
+        </div>
+    </div>
+ </div>
+<div class="portfolio" id="portfolio">
+    <div class="container">
+        <h1 class="subtitle">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="img/work-1.png">
+                <div class="layer">
+                    <h3>Calculator</h3>
+                    <p>I make a simple calculator using html, css and JavaScript.In this caliculator perform all operation</p>
+                    <a href="https://maaz205.github.io/calculator/" target="_blank">Check it</a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="img/work-2.png">
+                 <div class="layer">
+                    <h3>To-do-List</h3>
+                    <p>I make a simple To-do-List  using html, css and JavaScript.In this you add delete and update also.</p>
+                      <a href="https://maaz205.github.io/Todo-list/" target="_blank">Check it</a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="img/work-3.png">
+                 <div class="layer">
+                    <h3>ATM Dspenser</h3>
+                    <p>I make a ATM Despenser using html, css and JavaScript.In this your money Despensed into small notes</p>
+                      <a href="https://maaz205.github.io/ATM-despenser/" target="_blank">Check it</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<a href="https://github.com/Maaz205/" target="_blank" class="see">See More</a>
+<div class="contact" id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+<div class="sub-title">Contact Me</div>
+               <p>
+    <i class="fa-solid fa-at"></i>
+    <a href="mailto:su5028746@gmail.com" class="email">
+        su5028746@gmail.com
+    </a>
+</p>
+                <div class="social-icon">
+                    <a id="" href="" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                     <a id="" href="https://github.com/Maaz205/" target="_blank"><i class="fa-brands fa-github"></i></a>
+                </div>
+               <a href="img/My-CV.pdf" download class="btn btn-2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text " name="Name" placeholder="your name" required>
+                      <input type="email" name="Email" placeholder="your email" required>
+                      <textarea name="Message" rows="6" placeholder="your message"></textarea>
+                      <button type="submit" class="btn btn-2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>copyright @ Maaz. Made with<i class="fa-solid fa-heart"></i>by Easiy Toutorials</p>
+    </div>
+</div>
+    <script src="app.js"></script>
+</body>
+</html>
